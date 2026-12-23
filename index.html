@@ -41,6 +41,31 @@
                 border-radius: 8px;
                 box-shadow: 0 6px 20px rgba(0,0,0,0.08);
             }
+            .veille-card {
+                background: #1a1d20;
+                border: 1px solid rgba(255,255,255,0.08);
+                border-radius: 8px;
+                height: 100%;
+            }
+            .rss-item {
+                background: rgba(255,255,255,0.04);
+                border-left: 3px solid #64a19d;
+                border-radius: 4px;
+                padding: 12px 16px;
+                margin-bottom: 12px;
+                transition: background 0.2s;
+            }
+            .rss-item:hover {
+                background: rgba(255,255,255,0.08);
+            }
+            .rss-item a {
+                color: #ffffff;
+                text-decoration: none;
+                font-weight: 600;
+            }
+            .rss-item a:hover {
+                color: #64a19d;
+            }
             .about-list {
                 list-style: none;
                 padding-left: 0;
@@ -68,6 +93,7 @@
                         <li class="nav-item"><a class="nav-link" href="#about">Profil</a></li>
                         <li class="nav-item"><a class="nav-link" href="#stage">Stage</a></li>
                         <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#veille">Veille</a></li>
                         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                     </ul>
                 </div>
@@ -105,7 +131,7 @@
                         </ul>
                         
                         <p class="text-white-50 mt-4 text-center" style="font-size: 1.1rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
-                            Ce portfolio présente mon expérience en entreprise ainsi que mes réalisations techniques menées dans le cadre de ma formation en BTS SIO SISR.
+                            Ce portfolio présente mon expérience en entreprise, mes réalisations techniques menées en formation ainsi que ma veille technologique.
                         </p>
                     </div>
                 </div>
@@ -116,12 +142,12 @@
         <section class="projects-section bg-light" id="stage">
             <div class="container px-4 px-lg-5">
                 
-                <!-- ENCART RAPPORT DE STAGE -->
+                <!-- ENCART RAPPORT DE STAGE (EN ENTREPRISE) -->
                 <h2 class="text-center text-black mb-4 text-uppercase" style="letter-spacing: 2px;">Expérience en Entreprise</h2>
                 <div class="internship-card p-4 p-md-5 mb-5">
                     <div class="row align-items-center">
                         <div class="col-lg-8">
-                            <span class="badge bg-primary mb-2">Stage BTS SIO SISR — 6 Semaines (Mai / Juin 2026)</span>
+                            <span class="badge bg-primary mb-2">En entreprise — Stage BTS SIO SISR (6 Semaines)</span>
                             <h3 class="text-dark mb-3"><i class="fas fa-building text-primary me-2"></i> Administration Systèmes, Réseaux & Cybersécurité Multi-Sites</h3>
                             <p class="text-muted mb-3" style="line-height: 1.6;">
                                 Immersion au sein d'une Direction des Systèmes d'Information exploitant une infrastructure critique interconnectant plusieurs <strong>Datacenters</strong> et sites distants. Participation au Maintien en Condition Opérationnelle (MCO), à la migration progressive d'une grappe de serveurs <strong>DHCP Windows Server</strong>, à la rotation physique des sauvegardes sur bandes (<strong>Veeam / baie SAN</strong>), ainsi qu'au durcissement <strong>Active Directory</strong> et au déploiement d'un serveur de centralisation de logs <strong>Loki sous Docker</strong> (migration vers une base Linux standard Debian/Ubuntu après un premier test sur Alpine Linux).
@@ -146,7 +172,7 @@
                     </div>
                 </div>
 
-                <!-- SECTION PROJETS TECHNIQUES -->
+                <!-- SECTION PROJETS TECHNIQUES (EN FORMATION) -->
                 <h2 id="projects" class="text-center text-black mb-5 pt-4 text-uppercase" style="letter-spacing: 2px;">Mes Réalisations Techniques</h2>
                 
                 <div class="row g-4">
@@ -154,6 +180,7 @@
                     <div class="col-lg-4 col-md-6">
                         <div class="project-card d-flex flex-column justify-content-between p-4">
                             <div>
+                                <span class="badge bg-secondary mb-2">En formation — 1ère année</span>
                                 <h4 class="text-dark mb-3"><i class="fas fa-network-wired text-primary me-2"></i> Architecture Réseau & Sécurisation (VLANs)</h4>
                                 <p class="text-muted small"><strong>🚨 Le Défi :</strong> Isoler les flux réseau des collaborateurs des accès invités pour éliminer les risques d'intrusion sur les serveurs de l'entreprise.</p>
                                 <p class="text-muted small"><strong>💡 Solution :</strong> Conception et déploiement d'une architecture segmentée avec création de VLANs dédiés, routage inter-VLAN et mise en place de listes de contrôle d'accès (ACL) restrictives.</p>
@@ -175,6 +202,7 @@
                     <div class="col-lg-4 col-md-6">
                         <div class="project-card d-flex flex-column justify-content-between p-4">
                             <div>
+                                <span class="badge bg-secondary mb-2">En formation — 1ère année</span>
                                 <h4 class="text-dark mb-3"><i class="fas fa-server text-success me-2"></i> Virtualisation d'Infrastructure & MCO</h4>
                                 <p class="text-muted small"><strong>🚨 Le Défi :</strong> Consolider l'infrastructure matérielle pour réduire les coûts physiques tout en garantissant une haute disponibilité des applications métiers.</p>
                                 <p class="text-muted small"><strong>💡 Solution :</strong> Déploiement d'un hyperviseur VMware ESXi sur serveur HPE ProLiant. Virtualisation des rôles clés et intégration d'une sonde de supervision proactive avec Zabbix et d'un helpdesk GLPI.</p>
@@ -196,6 +224,7 @@
                     <div class="col-lg-4 col-md-12">
                         <div class="project-card d-flex flex-column justify-content-between p-4">
                             <div>
+                                <span class="badge bg-secondary mb-2">En formation — 1ère année</span>
                                 <h4 class="text-dark mb-3"><i class="fas fa-shield-alt text-warning me-2"></i> Gestion des Identités & Durcissement AD</h4>
                                 <p class="text-muted small"><strong>🚨 Le Défi :</strong> Centraliser la gestion des droits des utilisateurs et appliquer les politiques de sécurité préconisées par l'ANSSI contre les cybermenaces.</p>
                                 <p class="text-muted small"><strong>💡 Solution :</strong> Structuration de l'Active Directory (OUs), déploiement de stratégies de groupe (GPOs) critiques (complexité des mots de passe, blocage des clés USB) et réalisation d'audits de vulnérabilités réguliers.</p>
@@ -211,6 +240,105 @@
                                     <i class="fas fa-lock fa-3x text-warning mb-2"></i>
                                     <p class="small mb-0 px-2" style="font-size: 0.8rem; font-style: italic;">Audit de sécurité et remédiation AD effectués suivant les bonnes pratiques ANSSI.</p>
                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION VEILLE TECHNOLOGIQUE (AP-0 PARTIE II) -->
+        <section class="bg-black text-white py-5" id="veille" style="padding-top: 6rem !important; padding-bottom: 6rem !important;">
+            <div class="container px-4 px-lg-5">
+                <div class="text-center mb-5">
+                    <span class="badge bg-primary mb-2">AP-0 — Veille Technologique Individuelle</span>
+                    <h2 class="text-uppercase mb-3" style="letter-spacing: 2px;">Veille Technologique : Proxmox VE</h2>
+                    <p class="text-white-50 mx-auto" style="max-width: 750px;">
+                        Étude de <strong class="text-white">Proxmox Virtual Environment (VE)</strong>, solution open-source de virtualisation et d'hyperconvergence s'imposant comme alternative majeure à VMware vSphere depuis le rachat par Broadcom.
+                    </p>
+                </div>
+
+                <!-- 3 SOURCES FIABLES -->
+                <div class="row g-3 mb-5">
+                    <div class="col-md-4">
+                        <div class="veille-card p-3 text-center">
+                            <i class="fas fa-book text-primary mb-2"></i>
+                            <h6 class="text-white mb-1">Source Officielle</h6>
+                            <a href="https://www.proxmox.com/en/" target="_blank" rel="noopener noreferrer" class="small text-white-50">proxmox.com</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="veille-card p-3 text-center">
+                            <i class="fas fa-newspaper text-info mb-2"></i>
+                            <h6 class="text-white mb-1">Presse IT</h6>
+                            <a href="https://www.lemondeinformatique.fr" target="_blank" rel="noopener noreferrer" class="small text-white-50">lemondeinformatique.fr</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="veille-card p-3 text-center">
+                            <i class="fas fa-microchip text-success mb-2"></i>
+                            <h6 class="text-white mb-1">Presse Spécialisée</h6>
+                            <a href="https://www.silicon.fr" target="_blank" rel="noopener noreferrer" class="small text-white-50">silicon.fr</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NOTE DE SYNTHESE (TOUS LES CRITERES AP-0) -->
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-6">
+                        <div class="veille-card p-4">
+                            <h5 class="text-white mb-3"><i class="fas fa-info-circle text-primary me-2"></i> Descriptif & Origine</h5>
+                            <p class="text-white-50 small mb-2"><strong class="text-white">Date d'existence :</strong> Publié en avril 2008 par Proxmox Server Solutions GmbH (Autriche).</p>
+                            <p class="text-white-50 small mb-2"><strong class="text-white">Domaine d'activité :</strong> Virtualisation de serveurs, clusters haute disponibilité (HA) et infrastructures hyperconvergées (HCI) pour PME, ETI, collectivités et hébergeurs.</p>
+                            <p class="text-white-50 small mb-0"><strong class="text-white">Technologies :</strong> Basé sur Debian GNU/Linux, combine <strong class="text-white">KVM</strong> (VMs Windows/Linux) et <strong class="text-white">LXC</strong> (conteneurs Linux légers), avec stockage distribué (Ceph, ZFS), pare-feu intégré et migration à chaud.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="veille-card p-4">
+                            <h5 class="text-white mb-3"><i class="fas fa-project-diagram text-success me-2"></i> Interactions & Maintenance</h5>
+                            <p class="text-white-50 small mb-2"><strong class="text-white">Matériel :</strong> Serveurs x86_64 standards, stockage SSD/NVMe et réseaux redondés (10/25 Gbps).</p>
+                            <p class="text-white-50 small mb-2"><strong class="text-white">Systèmes & Humains :</strong> Interagit avec Proxmox Backup Server (PBS), Ansible, Terraform et Active Directory/LDAP. Piloté via interface web, API REST ou SSH (droits RBAC).</p>
+                            <p class="text-white-50 small mb-0"><strong class="text-white">Modèle de maintenance :</strong> Open-source (GNU AGPLv3) : édition <strong class="text-white">communautaire gratuite</strong> (forum, dépôt <em>No-Subscription</em>) ou <strong class="text-white">entreprise payante</strong> (abonnement par socket CPU, dépôt stable et support garanti).</p>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="veille-card p-4">
+                            <h5 class="text-white mb-3"><i class="fas fa-road text-warning me-2"></i> Roadmap, Projection & Évolutions</h5>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <p class="text-white-50 small mb-md-0"><strong class="text-white">Développement en cours / Court terme :</strong> Outils de migration simplifiée depuis VMware ESXi, renforcement du SDN (Software-Defined Networking) et consolidation de la gestion multi-clusters (<em>Proxmox Datacenter Manager</em>). Adoption accélérée dans les PME/ETI face à la hausse des coûts de licences.</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <p class="text-white-50 small mb-0"><strong class="text-white">Projection à long terme :</strong> Positionnement fort sur le marché du cloud souverain européen, maturité accrue de l'écosystème de partenaires/intégrateurs et renforcement continu de la sécurité des sauvegardes (chiffrement, protection anti-ransomware).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AGREGATEUR RSS : DEFINITION, PROCEDURE & FLUX EN DIRECT -->
+                <div class="veille-card p-4 p-md-5">
+                    <div class="row g-4">
+                        <div class="col-lg-5">
+                            <h4 class="text-white mb-3"><i class="fas fa-rss text-warning me-2"></i> Agrégateur de flux RSS</h4>
+                            <p class="text-white-50 small mb-3">
+                                <strong class="text-white">Définition :</strong> Un agrégateur de flux RSS (<em>Really Simple Syndication</em>) est un outil qui collecte automatiquement les nouveaux articles publiés par plusieurs sites d'actualité afin de les regrouper dans une interface unique, sans avoir à consulter chaque site manuellement.
+                            </p>
+                            <p class="text-white small fw-bold mb-2">Procédure de mise en place :</p>
+                            <ol class="text-white-50 small ps-3 mb-0" style="line-height: 1.7;">
+                                <li>Identifier les URL des flux RSS fiables (ex. : <em>Le Monde Informatique</em>, <em>Silicon.fr</em>).</li>
+                                <li>Utiliser un service ou script convertissant le XML RSS en JSON pour contourner les restrictions CORS sur GitHub Pages.</li>
+                                <li>Intégrer le composant JavaScript dans la section <code>#veille</code> du portfolio.</li>
+                                <li>Vérifier l'affichage dynamique et l'ouverture des liens dans un nouvel onglet.</li>
+                            </ol>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="text-white mb-0">Actualités IT en direct (Flux RSS)</h5>
+                                <span class="badge bg-success">Auto-actualisé</span>
+                            </div>
+                            <div id="rss-feed-container">
+                                <p class="text-white-50 small"><i class="fas fa-spinner fa-spin me-2"></i> Chargement des derniers articles...</p>
                             </div>
                         </div>
                     </div>
@@ -274,6 +402,58 @@
         <footer class="footer bg-black small text-center text-white-50"><div class="container px-4 px-lg-5">Copyright &copy; Soufiane SAYED 2026</div></footer>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <script src="js/scripts.js"></script>
-        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+        <script>
+            // Agrégateur de flux RSS (Le Monde Informatique - Virtualisation & Silicon.fr)
+            async function loadRssFeeds() {
+                const container = document.getElementById('rss-feed-container');
+                const feeds = [
+                    { name: 'Le Monde Informatique', url: 'https://www.lemondeinformatique.fr/flux-rss/thematique/virtualisation/rss.xml' },
+                    { name: 'Silicon.fr', url: 'https://www.silicon.fr/feed' }
+                ];
+
+                let items = [];
+                for (const feed of feeds) {
+                    try {
+                        const res = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feed.url)}`);
+                        const data = await res.json();
+                        if (data.status === 'ok' && Array.isArray(data.items)) {
+                            data.items.slice(0, 3).forEach(item => {
+                                items.push({
+                                    title: item.title,
+                                    link: item.link,
+                                    date: new Date(item.pubDate),
+                                    source: feed.name
+                                });
+                            });
+                        }
+                    } catch (e) {
+                        console.warn('Impossible de charger le flux :', feed.name);
+                    }
+                }
+
+                if (items.length === 0) {
+                    container.innerHTML = `
+                        <p class="text-white-50 small mb-2">Le flux en direct est temporairement indisponible. Consultez directement les sources :</p>
+                        <ul class="small mb-0">
+                            <li><a href="https://www.proxmox.com/en/news" target="_blank" rel="noopener noreferrer" class="text-info">Actualités officielles Proxmox</a></li>
+                            <li><a href="https://www.lemondeinformatique.fr" target="_blank" rel="noopener noreferrer" class="text-info">Le Monde Informatique</a></li>
+                            <li><a href="https://www.silicon.fr" target="_blank" rel="noopener noreferrer" class="text-info">Silicon.fr</a></li>
+                        </ul>`;
+                    return;
+                }
+
+                items.sort((a, b) => b.date - a.date);
+                container.innerHTML = items.slice(0, 5).map(item => `
+                    <div class="rss-item">
+                        <a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.title}</a>
+                        <div class="small text-white-50 mt-1">
+                            <span class="me-3"><i class="fas fa-tag me-1"></i>${item.source}</span>
+                            <span><i class="far fa-calendar-alt me-1"></i>${isNaN(item.date) ? '' : item.date.toLocaleDateString('fr-FR')}</span>
+                        </div>
+                    </div>
+                `).join('');
+            }
+            document.addEventListener('DOMContentLoaded', loadRssFeeds);
+        </script>
     </body>
 </html>
