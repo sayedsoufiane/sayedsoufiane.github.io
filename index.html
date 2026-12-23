@@ -194,25 +194,25 @@
                         <span class="badge bg-primary mb-2">Projet Fil Rouge — BTS SIO SISR</span>
                         <h3 class="text-dark mb-2"><i class="fas fa-sitemap text-primary me-2"></i> Architecture Globale — MénuiMétal (AP1 à AP-12bis)</h3>
                         <p class="text-muted mx-auto mb-0" style="max-width: 780px;">
-                            Maquette pédagogique multi-VLAN déployée, sécurisée, supervisée et auditée au fil des ateliers professionnels. Les documentations présentées reposent exclusivement sur un environnement de formation anonymisé.
+                            Maquette pédagogique multi-VLAN déployée, sécurisée, supervisée et auditée au fil des ateliers professionnels. Les réalisations présentées reposent exclusivement sur un environnement de formation anonymisé.
                         </p>
                     </div>
 
                     <!-- Schéma logique global -->
                     <div class="text-center bg-light rounded border p-3 mb-4">
-                        <a href="assets/img/schema-global-ap11-ap12.png" target="_blank" rel="noopener noreferrer" title="Ouvrir le schéma en plein écran">
-                            <img class="img-fluid rounded" src="assets/img/schema-global-ap11-ap12.png" alt="Schéma logique global de l'infrastructure MénuiMétal (AP1 à AP12)" loading="lazy" style="max-height: 460px; object-fit: contain;" />
+                        <a href="assets/img/schema-global-ap1-ap12.drawio_2.png" target="_blank" rel="noopener noreferrer" title="Ouvrir le schéma en plein écran">
+                            <img class="img-fluid rounded" src="assets/img/schema-global-ap1-ap12.drawio_2.png" alt="Schéma logique global de l'infrastructure MénuiMétal (AP1 à AP12)" loading="lazy" style="max-height: 460px; object-fit: contain;" />
                         </a>
                         <div class="d-flex justify-content-between align-items-center mt-2 px-1">
                             <span class="small text-muted"><i class="fas fa-info-circle me-1"></i> Schéma logique global (maquette pédagogique)</span>
-                            <a href="assets/img/schema-global-ap11-ap12.png" target="_blank" rel="noopener noreferrer" class="small fw-bold text-decoration-none">
+                            <a href="assets/img/schema-global-ap1-ap12.drawio_2.png" target="_blank" rel="noopener noreferrer" class="small fw-bold text-decoration-none">
                                 Agrandir <i class="fas fa-external-link-alt ms-1"></i>
                             </a>
                         </div>
                     </div>
 
                     <!-- 4 Pôles techniques (synthèse AP-12bis) -->
-                    <div class="row g-3 mb-4">
+                    <div class="row g-3 mb-5">
                         <div class="col-md-6 col-lg-3">
                             <div class="pillar-box p-3">
                                 <h6 class="text-dark fw-bold mb-2"><i class="fas fa-network-wired text-primary me-2"></i> 1. Infrastructure</h6>
@@ -239,8 +239,218 @@
                         </div>
                     </div>
 
-                    <!-- Cartes AP11 & AP-12bis -->
+                    <!-- CARTES DES ATELIERS PROFESSIONNELS (AP1 à AP-12bis) -->
                     <div class="row g-4">
+                        <!-- AP1 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP1 • Virtualisation & Réseau</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-cubes text-primary me-2"></i> Prise en main du contexte MénuiMétal</h5>
+                                    <p class="small text-muted mb-3">
+                                        Découverte de l'hyperviseur Proxmox VE, étude de la segmentation VLAN (LAN, Invités, DMZ, Gestion) et des accès distants (SSH, RDP, Netplan). Vérification du routage, clonage de la VM MariaDB et déploiement d'un serveur Debian.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-blue">Proxmox VE</span>
+                                        <span class="project-badge badge-dark">VLAN / Routage</span>
+                                        <span class="project-badge badge-green">SSH / RDP</span>
+                                        <span class="project-badge badge-orange">Debian</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP2 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP2 • Services Web</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-globe text-success me-2"></i> Déploiement CMS & Wiki (WordPress / DokuWiki)</h5>
+                                    <p class="small text-muted mb-3">
+                                        Mise en place de deux serveurs web Apache2/PHP dans le VLAN LAN, référencement DNS, gestion des droits utilisateurs et sécurisation. Liaison WordPress/MariaDB, structuration DokuWiki par namespaces et sauvegardes automatisées via cron.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-blue">Apache2 / PHP</span>
+                                        <span class="project-badge badge-green">WordPress</span>
+                                        <span class="project-badge badge-orange">DokuWiki</span>
+                                        <span class="project-badge badge-dark">MariaDB / Cron</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP3 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP3 • Windows Server</span>
+                                    <h5 class="text-dark mb-2"><i class="fab fa-windows text-primary me-2"></i> Active Directory, GPO & IIS/FTP</h5>
+                                    <p class="small text-muted mb-3">
+                                        Déploiement de Windows Server 2022 et clients Windows 10 (drivers VirtIO), promotion en contrôleur de domaine AD DS / DNS, structuration des OU, partages AGDLP, stratégies de groupe (GPO) et serveur FTP sous IIS avec chiffrement analysé via Wireshark.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-blue">AD DS / DNS</span>
+                                        <span class="project-badge badge-orange">AGDLP / GPO</span>
+                                        <span class="project-badge badge-green">IIS / FTPS</span>
+                                        <span class="project-badge badge-dark">Wireshark</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP4 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP4 • Parc, Mail & Switching</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-tools text-warning me-2"></i> GLPI, Postfix & Switch Cisco/HP</h5>
+                                    <p class="small text-muted mb-3">
+                                        Installation de GLPI connecté à MariaDB et à l'annuaire AD/LDAP (inventaire via agents, cycle de vie des tickets, FAQ et guides utilisateurs). Déploiement du serveur mail Postfix en DMZ, notifications GLPI, configuration de switches et sauvegarde TFTP.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-green">GLPI / LDAP</span>
+                                        <span class="project-badge badge-blue">Postfix</span>
+                                        <span class="project-badge badge-dark">Cisco / HP</span>
+                                        <span class="project-badge badge-orange">TFTP</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP5 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP5 • Stockage & Sauvegardes</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-hdd text-info me-2"></i> OpenMediaVault & RANCID</h5>
+                                    <p class="small text-muted mb-3">
+                                        Déploiement d'un serveur de stockage en réseau OpenMediaVault (sauvegardes distantes via SSH) et mise en place de RANCID pour automatiser la sauvegarde et le versioning (gitweb, crontab) des configurations des commutateurs Cisco et HP.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-green">OpenMediaVault</span>
+                                        <span class="project-badge badge-blue">RANCID</span>
+                                        <span class="project-badge badge-dark">Gitweb / Cron</span>
+                                        <span class="project-badge badge-orange">SSH / TFTP</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP6 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP6 • Supervision</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-heartbeat text-danger me-2"></i> Supervision réseau Nagios & SNMP</h5>
+                                    <p class="small text-muted mb-3">
+                                        Déploiement de Nagios avec notifications mail pour superviser serveurs et clients (état, charge CPU, espace disque). Supervision des switches HP et Cisco via SNMP, exploration MIB-2 (ifTable/OID), script d'inventaire des interfaces et plugin check_snmp.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-orange">Nagios</span>
+                                        <span class="project-badge badge-blue">SNMP / MIB-2</span>
+                                        <span class="project-badge badge-dark">Script Bash</span>
+                                        <span class="project-badge badge-green">Alertes Mail</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP7 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP7 • Journalisation</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-file-alt text-primary me-2"></i> Centralisation & analyse des logs</h5>
+                                    <p class="small text-muted mb-3">
+                                        Étude de journalctl et de l'observateur d'événements Windows (IDs 4624, 4625, 4771). Déploiement d'un serveur central Rsyslog (RainerScript TCP/UDP) collectant Linux, Apache2, Postfix, switches et Windows (NXLog filtré), interface LogAnalyzer, NTP et sauvegarde OMV.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-blue">Rsyslog</span>
+                                        <span class="project-badge badge-orange">NXLog</span>
+                                        <span class="project-badge badge-green">LogAnalyzer</span>
+                                        <span class="project-badge badge-dark">NTP / Bash</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP8 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP8 • Réseau & Sécurité L2</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-key text-success me-2"></i> DHCP multi-VLAN, FreeRADIUS & GLPI</h5>
+                                    <p class="small text-muted mb-3">
+                                        Déploiement d'un serveur DHCP Linux avec relais inter-VLAN (LAN et Invités), sécurisation de niveau 2 via FreeRADIUS (authentification MAC sur switches HP/Cisco), structuration des lieux/datacenters/baies dans GLPI et sauvegarde des configurations.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-blue">DHCP / Relais</span>
+                                        <span class="project-badge badge-orange">FreeRADIUS</span>
+                                        <span class="project-badge badge-green">GLPI Baies</span>
+                                        <span class="project-badge badge-dark">OMV / RANCID</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP9 Partie 1 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP9 (Partie 1) • Haute Dispo Windows</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-server text-primary me-2"></i> AD redondé, Failover DHCP & Cluster NLB</h5>
+                                    <p class="small text-muted mb-3">
+                                        Ajout d'un second contrôleur de domaine (Sysprep, réplication AD, rôles FSMO, tickets Kerberos), mise en place d'un basculement DHCP Windows (mode actif/passif, MCLT) et répartition de charge HTTP via un cluster IIS NLB en multidiffusion.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-blue">AD DS / FSMO</span>
+                                        <span class="project-badge badge-green">Failover DHCP</span>
+                                        <span class="project-badge badge-orange">IIS NLB</span>
+                                        <span class="project-badge badge-dark">Kerberos</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP9 Partie 2 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP9 (Partie 2) • Automatisation</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-terminal text-dark me-2"></i> Scripting PowerShell Active Directory</h5>
+                                    <p class="small text-muted mb-3">
+                                        Développement de fonctions PowerShell pour automatiser l'administration des comptes AD : listage par OU (Get-ADUser), création unitaire avec contrôles d'existence, génération sécurisée des identifiants/mots de passe (ConvertTo-SecureString) et import par lot CSV.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-dark">PowerShell</span>
+                                        <span class="project-badge badge-blue">Module AD</span>
+                                        <span class="project-badge badge-green">Import-CSV</span>
+                                        <span class="project-badge badge-orange">SecureString</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP10 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP10 • Haute Dispo Linux</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-random text-info me-2"></i> Réplication MariaDB, HAProxy & Heartbeat</h5>
+                                    <p class="small text-muted mb-3">
+                                        Mise en place d'une réplication MariaDB Master/Slave (sauvegarde mysqldump, tests de synchronisation), répartition de charge web avec HAProxy (page de statistiques) et redondance du load balancer via Heartbeat (IP virtuelle), le tout supervisé dans Nagios et Rsyslog.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-green">MariaDB M/S</span>
+                                        <span class="project-badge badge-blue">HAProxy</span>
+                                        <span class="project-badge badge-orange">Heartbeat VIP</span>
+                                        <span class="project-badge badge-dark">Nagios / Logs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AP11 -->
                         <div class="col-md-6">
                             <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
                                 <div>
@@ -249,20 +459,36 @@
                                     <p class="small text-muted mb-3">
                                         Durcissement SSH (port personnalisé, clés RSA), centralisation des journaux via Rsyslog, prévention d'intrusion Fail2ban avec alertes mail, et accès distant OpenVPN (PKI Easy-RSA, PAM, NAT).
                                     </p>
-                                    <div class="mb-3">
+                                    <div>
                                         <span class="project-badge badge-dark">SSH / RSA</span>
                                         <span class="project-badge badge-blue">Rsyslog</span>
                                         <span class="project-badge badge-orange">Fail2ban</span>
                                         <span class="project-badge badge-green">OpenVPN</span>
                                     </div>
                                 </div>
+                            </div>
+                        </div>
+
+                        <!-- AP12 -->
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
                                 <div>
-                                    <a href="docs/formation/AP11-Dispositifs-Securite.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
-                                        <i class="fas fa-file-pdf me-1"></i> Compte rendu PDF
-                                    </a>
+                                    <span class="badge bg-dark mb-2">AP12 • Observabilité & Stockage</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-chart-area text-warning me-2"></i> Prometheus, Grafana & WebDAV HTTPS</h5>
+                                    <p class="small text-muted mb-3">
+                                        Collecte de métriques (node_exporter, snmp_exporter, apache_exporter), tableaux de bord Grafana et alertes Prometheus sur serveurs et switches. Déploiement d'un stockage de sauvegarde WebDAV chiffré SSL (tests curl/Cadaver), protégé par Fail2ban et supervisé sous Nagios.
+                                    </p>
+                                    <div>
+                                        <span class="project-badge badge-orange">Prometheus</span>
+                                        <span class="project-badge badge-blue">Grafana</span>
+                                        <span class="project-badge badge-green">WebDAV SSL</span>
+                                        <span class="project-badge badge-dark">Fail2ban</span>
+                                    </div>
                                 </div>
                             </div>
                         </div>
+
+                        <!-- AP-12bis -->
                         <div class="col-md-6">
                             <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
                                 <div>
@@ -271,17 +497,12 @@
                                     <p class="small text-muted mb-3">
                                         Vérification complète de la chaîne de services MénuiMétal : contrôles IP/VLAN, preuves fonctionnelles par service, tickets GLPI de résolution et mise à jour du schéma réseau.
                                     </p>
-                                    <div class="mb-3">
+                                    <div>
                                         <span class="project-badge badge-green">Recette IP/VLAN</span>
                                         <span class="project-badge badge-blue">Tickets GLPI</span>
                                         <span class="project-badge badge-orange">Supervision</span>
                                         <span class="project-badge badge-dark">Haute Dispo</span>
                                     </div>
-                                </div>
-                                <div>
-                                    <a href="docs/formation/AP-12bis-Mise-a-Niveau.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
-                                        <i class="fas fa-file-pdf me-1"></i> Grille de recette PDF
-                                    </a>
                                 </div>
                             </div>
                         </div>
