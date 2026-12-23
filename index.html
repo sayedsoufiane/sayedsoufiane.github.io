@@ -41,6 +41,19 @@
                 border-radius: 8px;
                 box-shadow: 0 6px 20px rgba(0,0,0,0.08);
             }
+            .infra-card {
+                background: #ffffff;
+                border-top: 4px solid #64a19d;
+                border-radius: 8px;
+                box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+            }
+            .pillar-box {
+                background: #f8f9fa;
+                border: 1px solid #e9ecef;
+                border-left: 4px solid #64a19d;
+                border-radius: 6px;
+                height: 100%;
+            }
             .veille-card {
                 background: #1a1d20;
                 border: 1px solid rgba(255,255,255,0.08);
@@ -174,6 +187,106 @@
 
                 <!-- SECTION PROJETS TECHNIQUES (EN FORMATION) -->
                 <h2 id="projects" class="text-center text-black mb-5 pt-4 text-uppercase" style="letter-spacing: 2px;">Mes Réalisations Techniques</h2>
+
+                <!-- VUE GÉNÉRALE INFRASTRUCTURE MÉNUIMÉTAL (AP1 -> AP-12bis) -->
+                <div class="infra-card p-4 p-md-5 mb-5">
+                    <div class="text-center mb-4">
+                        <span class="badge bg-primary mb-2">Projet Fil Rouge — BTS SIO SISR</span>
+                        <h3 class="text-dark mb-2"><i class="fas fa-sitemap text-primary me-2"></i> Architecture Globale — MénuiMétal (AP1 à AP-12bis)</h3>
+                        <p class="text-muted mx-auto mb-0" style="max-width: 780px;">
+                            Maquette pédagogique multi-VLAN déployée, sécurisée, supervisée et auditée au fil des ateliers professionnels. Les documentations présentées reposent exclusivement sur un environnement de formation anonymisé.
+                        </p>
+                    </div>
+
+                    <!-- Schéma logique global -->
+                    <div class="text-center bg-light rounded border p-3 mb-4">
+                        <a href="assets/img/schema-global-ap11-ap12.png" target="_blank" rel="noopener noreferrer" title="Ouvrir le schéma en plein écran">
+                            <img class="img-fluid rounded" src="assets/img/schema-global-ap11-ap12.png" alt="Schéma logique global de l'infrastructure MénuiMétal (AP1 à AP12)" loading="lazy" style="max-height: 460px; object-fit: contain;" />
+                        </a>
+                        <div class="d-flex justify-content-between align-items-center mt-2 px-1">
+                            <span class="small text-muted"><i class="fas fa-info-circle me-1"></i> Schéma logique global (maquette pédagogique)</span>
+                            <a href="assets/img/schema-global-ap11-ap12.png" target="_blank" rel="noopener noreferrer" class="small fw-bold text-decoration-none">
+                                Agrandir <i class="fas fa-external-link-alt ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 4 Pôles techniques (synthèse AP-12bis) -->
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6 col-lg-3">
+                            <div class="pillar-box p-3">
+                                <h6 class="text-dark fw-bold mb-2"><i class="fas fa-network-wired text-primary me-2"></i> 1. Infrastructure</h6>
+                                <p class="small text-muted mb-0">DNS (zone directe, CNAME, MX), Active Directory (OU, AGDLP, GPO), Postfix / Courier-IMAP, OpenVPN et RADIUS (affectation dynamique de VLAN).</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="pillar-box p-3">
+                                <h6 class="text-dark fw-bold mb-2"><i class="fas fa-chart-line text-success me-2"></i> 2. Parc & Supervision</h6>
+                                <p class="small text-muted mb-0">GLPI (agents, inventaire, tickets/SLA, liaison LDAP/AD), Nagios (SNMPv2c, dépendances parent) et Prometheus + Grafana (Alertmanager).</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="pillar-box p-3">
+                                <h6 class="text-dark fw-bold mb-2"><i class="fas fa-database text-warning me-2"></i> 3. Logs & Sauvegardes</h6>
+                                <p class="small text-muted mb-0">Rsyslog / LogAnalyzer (switches HP/Cisco, NXLog, NTP), dumps MariaDB, OpenMediaVault (RAID, rsync, SMART) et RANCID/TFTP.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="pillar-box p-3">
+                                <h6 class="text-dark fw-bold mb-2"><i class="fas fa-layer-group text-info me-2"></i> 4. Haute Disponibilité</h6>
+                                <p class="small text-muted mb-0">HAProxy + Heartbeat (VIP), réplication MariaDB maître-esclave, basculement DHCP Windows multi-VLAN, IIS NLB + DFS-R et WebDAV HTTPS.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cartes AP11 & AP-12bis -->
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP11 • Sécurité</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-shield-alt text-primary me-2"></i> Dispositifs de sécurité réseau</h5>
+                                    <p class="small text-muted mb-3">
+                                        Durcissement SSH (port personnalisé, clés RSA), centralisation des journaux via Rsyslog, prévention d'intrusion Fail2ban avec alertes mail, et accès distant OpenVPN (PKI Easy-RSA, PAM, NAT).
+                                    </p>
+                                    <div class="mb-3">
+                                        <span class="project-badge badge-dark">SSH / RSA</span>
+                                        <span class="project-badge badge-blue">Rsyslog</span>
+                                        <span class="project-badge badge-orange">Fail2ban</span>
+                                        <span class="project-badge badge-green">OpenVPN</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <a href="docs/formation/AP11-Dispositifs-Securite.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                        <i class="fas fa-file-pdf me-1"></i> Compte rendu PDF
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-light rounded border p-4 h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="badge bg-dark mb-2">AP-12bis • Audit & Recette</span>
+                                    <h5 class="text-dark mb-2"><i class="fas fa-clipboard-check text-success me-2"></i> Mise à niveau globale de l'infra</h5>
+                                    <p class="small text-muted mb-3">
+                                        Vérification complète de la chaîne de services MénuiMétal : contrôles IP/VLAN, preuves fonctionnelles par service, tickets GLPI de résolution et mise à jour du schéma réseau.
+                                    </p>
+                                    <div class="mb-3">
+                                        <span class="project-badge badge-green">Recette IP/VLAN</span>
+                                        <span class="project-badge badge-blue">Tickets GLPI</span>
+                                        <span class="project-badge badge-orange">Supervision</span>
+                                        <span class="project-badge badge-dark">Haute Dispo</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <a href="docs/formation/AP-12bis-Mise-a-Niveau.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                        <i class="fas fa-file-pdf me-1"></i> Grille de recette PDF
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
                 
                 <div class="row g-4">
                     <!-- PROJET 1 : RESEAU -->
